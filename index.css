@@ -1,0 +1,32 @@
+/* 1 zadanie */
+h3:nth-child(1) {
+    color:pink
+}
+#greycol {
+    color:grey
+}
+p:first-child {
+    color:red
+}
+p:nth-child(n+3) {
+    color:green
+}
+p.yellow {
+    color:yellow
+}
+/* 2 zadanie */
+li:nth-child(1) {
+    color:blue
+}
+li:nth-child(2) {
+    color:orange
+}
+li:nth-child(3) {
+    color:purple
+}
+li:nth-child(4) {
+    color:brown
+}
+li:nth-child(5) {
+    color:cyan
+}
